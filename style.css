@@ -1,0 +1,13 @@
+*{box-sizing:border-box}body{margin:0;font-family:Poppins,sans-serif;background:#fff8ed;color:#2b2148}
+.app{display:grid;grid-template-columns:220px minmax(0,1fr);min-height:100vh}
+nav{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;padding:12px;background:#2b2148}
+aside{display:flex;flex-direction:column;align-items:center;padding:24px;background:linear-gradient(#d9d4f7,#f4dce5)}
+main{padding:32px;max-width:850px;width:100%}h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.1}
+button{font:inherit;border:0;border-radius:10px;padding:8px 16px;margin:4px;background:#9ea7e8;color:#201840;cursor:pointer}button:disabled{opacity:.4}[aria-current=true]{background:#e6a9c0}
+:focus-visible{outline:3px solid #6d5bd0}label{display:block;margin:10px 0}input,select{font:inherit;margin-left:8px;max-width:100%}
+.bot{width:170px}.training,.processing{animation:bob .6s 4}.successful,.predicting{animation:bob .8s 2}.exploring{animation:bob 1s infinite}@keyframes bob{50%{transform:translateY(-8px)}}@media(prefers-reduced-motion){.bot{animation:none!important}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));margin-top:24px}.cards button{height:170px;font-size:1.3rem;background:linear-gradient(160deg,#dff3eb,#9ea7e8)}.cards .Forest{background:linear-gradient(160deg,#f4dce5,#b9a4e3)}.cards .Realm{background:linear-gradient(160deg,#70519a,#2b2148);color:#fff}
+.Forest{background:#f3ebfa}.Realm{background:#211a3b;color:#fff8ed}.Realm aside{color:#2b2148}
+.scroll{overflow:auto;max-height:300px}td input{width:100px;margin:0}
+.maze{display:grid;grid-template-columns:repeat(5,56px);gap:4px}.maze div{height:56px;display:grid;place-items:center;border-radius:8px;background:#70519a;color:#fff}.maze .wall{background:#e6a9c0}
+@media(max-width:700px){.app{display:block}main{padding:18px}}
